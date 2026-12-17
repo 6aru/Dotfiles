@@ -90,10 +90,9 @@
             "d":       Delete, // delete song from queue
             "i":       ShowInfo,
             "C":       JumpToCurrent,
-            "<C-s>":   Save, // save current playng queue to new playlist
+            "<C-s>":   Save, // save current playing queue to new playlist
         },
     ),
-    // Customize Search Tab
     search: (
         case_sensitive: false,
         mode: Contains,
@@ -115,26 +114,118 @@
         format: "{title}\n{artist}\n{album}",
         align: Center,
     ),
-    // Customize tabs here
     tabs: [
         (
             name: "Queue",
             pane: Split(
                 direction: Horizontal,
                 panes: [
-                    (size: "75%", pane: Pane(Queue)),
-                    (size: "25%",  
-                            pane: Split(
-                                direction: Vertical,
-                                panes: [
-                                    (
-                                            size: "75%",
-                                            borders: "NONE",
-                                            pane: Pane(AlbumArt),
+                    (
+                        size: "45%",
+                        borders: "ALL",
+                        pane: Split(
+                            direction: Vertical,
+                            panes: [
+                                (size: "100%", pane: Pane(AlbumArt)),
+                                (
+                                    size: "1",
+                                    pane: Pane(Property(
+                                        content: [(
+                                            kind: Property(Song(Title)),
+                                            style: (fg: "#ffffff", modifiers: "Bold"),
+                                            default: (
+                                                kind: Property(Song(Filename)),
+                                                style: (fg: "#ffffff", modifiers: "Bold"),
+                                            ),
+                                        )],
+                                        align: Center,
+                                        scroll_speed: 1,
+                                    )),
+                                ),
+                                (
+                                    size: "1",
+                                    pane: Pane(Property(
+                                        content: [(
+                                            kind: Property(Song(Artist)),
+                                            style: (fg: "#9a9a9a"),
+                                            default: (
+                                                kind: Text("Unknown Artist"),
+                                                style: (fg: "#4a4a4a"),
+                                            ),
+                                        )],
+                                        align: Center,
+                                        scroll_speed: 1,
+                                    )),
+                                ),
+                                (
+                                    size: "1",
+                                    pane: Pane(Property(
+                                        content: [(
+                                            kind: Property(Song(Album)),
+                                            style: (fg: "#5a5a5a"),
+                                            default: (
+                                                kind: Text(""),
+                                                style: (fg: "#5a5a5a"),
+                                            ),
+                                        )],
+                                        align: Center,
+                                        scroll_speed: 1,
+                                    )),
+                                ),
+                                (size: "1", pane: Pane(ProgressBar)),
+                                (
+                                    size: "1",
+                                    pane: Split(
+                                        direction: Horizontal,
+                                        panes: [
+                                            (
+                                                size: "33%",
+                                                pane: Pane(Property(
+                                                    content: [(
+                                                        kind: Property(Status(Elapsed)),
+                                                        style: (fg: "#777777"),
+                                                    )],
+                                                    align: Left,
+                                                    scroll_speed: 1,
+                                                )),
+                                            ),
+                                            (
+                                                size: "34%",
+                                                pane: Pane(Property(
+                                                    content: [(
+                                                        kind: Property(Status(StateV2(
+                                                            playing_label: "▶",
+                                                            paused_label: "❚❚",
+                                                            stopped_label: "■",
+                                                        ))),
+                                                        style: (fg: "#e6e6e6"),
+                                                    )],
+                                                    align: Center,
+                                                    scroll_speed: 1,
+                                                )),
+                                            ),
+                                            (
+                                                size: "33%",
+                                                pane: Pane(Property(
+                                                    content: [(
+                                                        kind: Property(Status(Duration)),
+                                                        style: (fg: "#777777"),
+                                                    )],
+                                                    align: Right,
+                                                    scroll_speed: 1,
+                                                )),
+                                            ),
+                                        ],
                                     ),
-                                ],
-                            ),
-                    ),  
+                                ),
+                            ],
+                        ),
+                    ),
+                    (
+                        size: "55%",
+                        borders: "ALL",
+                        pane: Pane(Queue),
+                    ),
                 ],
             ),
         ),
