@@ -2,6 +2,11 @@
 #![enable(unwrap_newtypes)]
 #![enable(unwrap_variant_newtypes)]
 
+// Monochrome "Player" theme, matches the i3 / polybar / rofi / dunst setup.
+//   black  #0a0a0a   panel  #151515   border #3a3a3a   lit tile #2e2e2e
+//   white  #ffffff   text   #e6e6e6   focus  #d9d9d9
+//   gray   #9a9a9a / #777777 / #4a4a4a
+
 (
     default_album_art_path: None,
     show_song_table_header: true,
@@ -11,68 +16,73 @@
     symbols: (
         song: "󰎈 ",
         dir: "󰉋 ",
-        marker: " ",
+        marker: "▌ ",
         ellipsis: "...",
     ),
 
-    text_color: "#ebdbb2",
+    // Inherit the terminal background and text color.
+    // If your terminal is not #0a0a0a, set background_color: "#0a0a0a".
+    background_color: None,
+    text_color: None,
 
     tab_bar: (
         enabled: true,
         active_style: (
-            bg: "#282828",
-            fg: "#fabd2f",
+            bg: "#2e2e2e",
+            fg: "#ffffff",
             modifiers: "Bold",
         ),
         inactive_style: (
-            fg: "#928374",
+            fg: "#777777",
             modifiers: "",
         ),
     ),
 
+    // Currently playing song: white bar, black text
     highlighted_item_style: (
-        fg: "#b8bb26",
+        fg: "#0a0a0a",
+        bg: "#d9d9d9",
         modifiers: "Bold",
     ),
 
+    // Item under the cursor: lit tile
     current_item_style: (
-        fg: "#83a598",
-        bg: "#282828",
+        fg: "#ffffff",
+        bg: "#2e2e2e",
         modifiers: "Bold",
     ),
 
     borders_style: (
-        fg: "#928374",
-        modifiers: "Bold",
+        fg: "#3a3a3a",
     ),
 
     highlight_border_style: (
-        fg: "#fabd2f",
+        fg: "#d9d9d9",
     ),
 
     progress_bar: (
-        symbols: ["┄", "┅", "━"],
+        symbols: ["━", "╸", "━"],
         track_style: (
-            fg: "#3c3836",
+            fg: "#3a3a3a",
         ),
         elapsed_style: (
-            fg: "#fabd2f",
+            fg: "#e6e6e6",
         ),
         thumb_style: (
-            fg: "#83a598",
+            fg: "#ffffff",
         ),
     ),
 
     scrollbar: (
-        symbols: ["", "", "", ""],
+        symbols: ["│", "┃", "╷", "╵"],
         track_style: (
-            fg: "#928374",
+            fg: "#2a2a2a",
         ),
         ends_style: (
-            fg: "#928374",
+            fg: "#2a2a2a",
         ),
         thumb_style: (
-            fg: "#fabd2f",
+            fg: "#777777",
         ),
     ),
 
@@ -95,53 +105,66 @@
         ),
     ],
 
+    // Queue: track number, title, time
     song_table_format: [
+        (
+            prop: (
+                kind: Property(Track),
+                style: (
+                    fg: "#4a4a4a",
+                ),
+                highlighted_item_style: (
+                    fg: "#0a0a0a",
+                    bg: "#d9d9d9",
+                    modifiers: "Bold",
+                ),
+                default: (
+                    kind: Text("-"),
+                    style: (
+                        fg: "#4a4a4a",
+                    ),
+                ),
+            ),
+            width: "8%",
+        ),
         (
             prop: (
                 kind: Property(Title),
                 style: (
-                    fg: "#83a598",
+                    fg: "#c8c8c8",
                 ),
                 highlighted_item_style: (
-                    fg: "#282828",
+                    fg: "#0a0a0a",
+                    bg: "#d9d9d9",
                     modifiers: "Bold",
                 ),
                 default: (
                     kind: Property(Filename),
                     style: (
-                        fg: "#928374",
+                        fg: "#777777",
                     ),
                 ),
             ),
-            width: "50%",
-        ),
-        (
-            prop: (
-                kind: Property(Artist),
-                style: (
-                    fg: "#d3869b",
-                ),
-                default: (
-                    kind: Text("Unknown Artist"),
-                    style: (
-                        fg: "#928374",
-                    ),
-                ),
-            ),
-            width: "45%",
+            width: "72%",
         ),
         (
             prop: (
                 kind: Property(Duration),
                 style: (
-                    fg: "#fabd2f",
+                    fg: "#777777",
+                ),
+                highlighted_item_style: (
+                    fg: "#0a0a0a",
+                    bg: "#d9d9d9",
+                    modifiers: "Bold",
                 ),
             ),
-            width: "10%",
+            width: "20%",
             alignment: Right,
         ),
     ],
 
+    // Bottom status line: state + time | hints | volume + modes
     header: (
         rows: [
             (
@@ -150,117 +173,83 @@
                         kind: Property(
                             Status(
                                 StateV2(
-                                    playing_label: " 🔊",
-                                    paused_label: " ❚❚",
-                                    stopped_label: " ⏹️",
+                                    playing_label: "▶",
+                                    paused_label: "❚❚",
+                                    stopped_label: "■",
                                 )
                             )
                         ),
                         style: (
-                            fg: "#83a598",
-                            modifiers: "Bold",
-                        ),
-                    ),
-                ],
-
-                center: [
-                    (
-                        kind: Property(Song(Title)),
-                        style: (
-                            fg: "#ebdbb2",
-                            modifiers: "Bold",
-                        ),
-                        default: (
-                            kind: Property(Song(Filename)),
-                            style: (
-                                fg: "#ebdbb2",
-                                modifiers: "Bold",
-                            ),
-                        ),
-                    ),
-                ],
-
-                right: [
-                    (
-                        kind: Text("Vol: "),
-                        style: (
-                            fg: "#fabd2f",
-                            modifiers: "Bold",
+                            fg: "#e6e6e6",
                         ),
                     ),
                     (
-                        kind: Property(Status(Volume)),
-                        style: (
-                            fg: "#fabd2f",
-                            modifiers: "Bold",
-                        ),
+                        kind: Text("  "),
                     ),
-                    (
-                        kind: Text("% "),
-                        style: (
-                            fg: "#fabd2f",
-                            modifiers: "Bold",
-                        ),
-                    ),
-                ],
-            ),
-
-            (
-                left: [
                     (
                         kind: Property(Status(Elapsed)),
                         style: (
-                            fg: "#ebdbb2",
+                            fg: "#777777",
                         ),
                     ),
                     (
-                        kind: Text("/"),
+                        kind: Text(" / "),
                         style: (
-                            fg: "#928374",
+                            fg: "#4a4a4a",
                         ),
                     ),
                     (
                         kind: Property(Status(Duration)),
                         style: (
-                            fg: "#ebdbb2",
+                            fg: "#777777",
                         ),
                     ),
                 ],
 
                 center: [
                     (
-                        kind: Property(Song(Artist)),
+                        kind: Text("p pause · < > skip · F search · ? help"),
                         style: (
-                            fg: "#d3869b",
-                            modifiers: "Bold",
-                        ),
-                        default: (
-                            kind: Text("Unknown Artist"),
-                            style: (
-                                fg: "#fb4934",
-                                modifiers: "Bold",
-                            ),
+                            fg: "#4a4a4a",
                         ),
                     ),
                 ],
 
                 right: [
                     (
+                        kind: Text("vol "),
+                        style: (
+                            fg: "#4a4a4a",
+                        ),
+                    ),
+                    (
+                        kind: Property(Status(Volume)),
+                        style: (
+                            fg: "#777777",
+                        ),
+                    ),
+                    (
+                        kind: Text("%  "),
+                        style: (
+                            fg: "#4a4a4a",
+                        ),
+                    ),
+                    (
                         kind: Property(
                             Widget(
                                 States(
                                     active_style: (
-                                        fg: "#b16286",
+                                        fg: "#ffffff",
                                         modifiers: "Bold",
                                     ),
                                     separator_style: (
-                                        fg: "#928374",
+                                        fg: "#3a3a3a",
                                     ),
                                 )
                             )
                         ),
                         style: (
-                            fg: "#928374",
+                            fg: "#4a4a4a",
                         ),
                     ),
                 ],
@@ -272,47 +261,16 @@
         direction: Vertical,
         panes: [
             (
-                size: "4",
-                pane: Split(
-                    direction: Horizontal,
-                    panes: [
-                        (
-                            size: "100%",
-                            pane: Split(
-                                direction: Vertical,
-                                panes: [
-                                    (
-                                        size: "4",
-                                        borders: "ALL",
-                                        pane: Pane(Header),
-                                    ),
-                                ],
-                            ),
-                        ),
-                    ],
-                ),
-            ),
-            (
                 size: "3",
                 pane: Pane(Tabs),
             ),
             (
                 size: "100%",
-                pane: Split(
-                    direction: Horizontal,
-                    panes: [
-                        (
-                            size: "100%",
-                            borders: "NONE",
-                            pane: Pane(TabContent),
-                        ),
-                    ],
-                ),
+                pane: Pane(TabContent),
             ),
             (
-                size: "3",
-                borders: "TOP | BOTTOM",
-                pane: Pane(ProgressBar),
+                size: "1",
+                pane: Pane(Header),
             ),
         ],
     ),
