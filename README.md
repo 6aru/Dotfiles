@@ -6,10 +6,10 @@
 
 ![Debian_13](https://img.shields.io/badge/Debian_13-A81D33?style=flat-square&logo=debian) ![Kitty](https://img.shields.io/badge/Kitty-000000?style=flat-square) ![Yazi](https://img.shields.io/badge/Yazi-000000?style=flat-square) ![MPD](https://img.shields.io/badge/MPD-000000?style=flat-square) ![rmpc](https://img.shields.io/badge/rmpc-000000?style=flat-square) ![Fastfetch](https://img.shields.io/badge/Fastfetch-000000?style=flat-square) ![Xfce](https://img.shields.io/badge/Xfce-000000?style=flat-square)
 
-  <img src="https://github.com/user-attachments/assets/c5320339-6b4d-4925-9028-50678e349667" width="24%">
-  <img src="https://github.com/user-attachments/assets/b14e95a5-8158-4c7c-8556-5d94be382e46" width="24%">
-  <img src="https://github.com/user-attachments/assets/d8d19ad7-0029-4dd5-8912-ec858564ea72" width="24%">
-  <img src="https://github.com/user-attachments/assets/33fd539f-11cd-42f1-a9ed-0307d7c8ba9f" width="24%">
+<img src="https://github.com/user-attachments/assets/c5320339-6b4d-4925-9028-50678e349667" width="24%" alt="Fastfetch">
+<img src="https://github.com/user-attachments/assets/b14e95a5-8158-4c7c-8556-5d94be382e46" width="24%" alt="rmpc">
+<img src="https://github.com/user-attachments/assets/d8d19ad7-0029-4dd5-8912-ec858564ea72" width="24%" alt="Kitty">
+<img src="https://github.com/user-attachments/assets/33fd539f-11cd-42f1-a9ed-0307d7c8ba9f" width="24%" alt="Yazi">
 
 </div>
 
