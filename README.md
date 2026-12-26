@@ -2,7 +2,7 @@
 
 ![DOTFILES](https://img.shields.io/badge/Dotfiles-A81D33?style=for-the-badge&labelColor=A81D33&color=A81D33)
 ![DOTFILES Stack](https://img.shields.io/badge/gray%20on%20black%20%C2%B7%20keyboard%20first%20%C2%B7%20nothing%20extra-000000?style=for-the-badge&labelColor=000000&color=ffffff)
-
+  <a href="https://github.com/6aru/Dotfiles/stargazers"><img src="https://img.shields.io/github/stars/6aru/Dotfiles?style=for-the-badge&labelColor=000000&color=ffffff" alt="Stars"></a>
 
 ![Debian_13](https://img.shields.io/badge/Debian_13-A81D33?style=flat-square&logo=debian) ![Kitty](https://img.shields.io/badge/Kitty-000000?style=flat-square) ![Yazi](https://img.shields.io/badge/Yazi-000000?style=flat-square) ![MPD](https://img.shields.io/badge/MPD-000000?style=flat-square) ![rmpc](https://img.shields.io/badge/rmpc-000000?style=flat-square) ![Fastfetch](https://img.shields.io/badge/Fastfetch-000000?style=flat-square) ![Xfce](https://img.shields.io/badge/Xfce-000000?style=flat-square)
 
