@@ -1,50 +1,36 @@
 <div align="center">
 
-# Dotfiles
+# ◼ dotfiles ◻
 
-> Personal Linux configuration files for Debian 13.
+**Gray on black. Keyboard first. Nothing extra.**
 
-![Debian](https://img.shields.io/badge/Debian-13-A81D33?style=for-the-badge&logo=debian)
-![Terminal](https://img.shields.io/badge/Terminal-Kitty-181818?style=for-the-badge)
-![MPD](https://img.shields.io/badge/Music-MPD-181818?style=for-the-badge)
-![rmpc](https://img.shields.io/badge/Client-rmpc-181818?style=for-the-badge)
-![Fastfetch](https://img.shields.io/badge/System-Fastfetch-181818?style=for-the-badge)
+![Debian_13](https://img.shields.io/badge/Debian_13-A81D33?style=flat-square&logo=debian) ![Kitty](https://img.shields.io/badge/Kitty-181818?style=flat-square) ![Yazi](https://img.shields.io/badge/Yazi-181818?style=flat-square) ![MPD](https://img.shields.io/badge/MPD-181818?style=flat-square) ![rmpc](https://img.shields.io/badge/rmpc-181818?style=flat-square) ![Fastfetch](https://img.shields.io/badge/Fastfetch-181818?style=flat-square) ![Xfce](https://img.shields.io/badge/Xfce-181818?style=flat-square)
 
 </div>
 
----
+| <sub><b>Fastfetch</b></sub> | <sub><b>rmpc</b></sub> | <sub><b>Kitty</b></sub> | <sub><b>Yazi</b></sub> |
+|:---:|:---:|:---:|:---:|
+| <a href="https://github.com/user-attachments/assets/c5320339-6b4d-4925-9028-50678e349667"><img src="https://github.com/user-attachments/assets/c5320339-6b4d-4925-9028-50678e349667" alt="Fastfetch" width="100%"></a> | <a href="https://github.com/user-attachments/assets/b14e95a5-8158-4c7c-8556-5d94be382e46"><img src="https://github.com/user-attachments/assets/b14e95a5-8158-4c7c-8556-5d94be382e46" alt="rmpc" width="100%"></a> | <a href="https://github.com/user-attachments/assets/d8d19ad7-0029-4dd5-8912-ec858564ea72"><img src="https://github.com/user-attachments/assets/d8d19ad7-0029-4dd5-8912-ec858564ea72" alt="Kitty" width="100%"></a> | <a href="https://github.com/user-attachments/assets/33fd539f-11cd-42f1-a9ed-0307d7c8ba9f"><img src="https://github.com/user-attachments/assets/33fd539f-11cd-42f1-a9ed-0307d7c8ba9f" alt="Yazi" width="100%"></a> |
 
-![Fastfetch](https://github.com/user-attachments/assets/c5320339-6b4d-4925-9028-50678e349667)
-![rmpc](https://github.com/user-attachments/assets/b14e95a5-8158-4c7c-8556-5d94be382e46)
-![kitty](https://github.com/user-attachments/assets/d8d19ad7-0029-4dd5-8912-ec858564ea72)
-![yazi](https://github.com/user-attachments/assets/33fd539f-11cd-42f1-a9ed-0307d7c8ba9f)
-
-## 📦 About
-
-This repository contains my personal Linux configuration files.
-
-Everything is designed for a clean, minimal, keyboard-driven workflow on **Debian 13**. New configurations will be added over time as my setup evolves.
+<div align="center"><sub>Click a shot to see it full size.</sub></div>
 
 ---
 
-## 📂 Currently Included
+## ▍Setup
 
-```text
-.config
-├── fastfetch
-├── kitty
-├── yazi
-├── mpd
-└── rmpc
-```
+| Folder | What it is | Guide |
+| :--- | :--- | :---: |
+| `kitty` | Terminal, Gnome-ish gray-on-black colors | [→](kitty/README.md) |
+| `yazi` | File manager with borders, Git marks and key hints | [→](yazi/README.md) |
+| `mpd` | Music server | [→](mpd/README.md) |
+| `rmpc` | Music client, monochrome "Player" theme | [→](rmpc/README.md) |
+| `fastfetch` | System info with a BMO logo | [→](fastfetch/README.md) |
+| `Xfce Dynamic Notch` | Floating pill panel in pure GTK CSS | [→](Xfce%20Dynamic%20Notch/README.md) |
 
----
+**Suggested order:** kitty → mpd → rmpc → yazi → fastfetch
 
-## ✨ Philosophy
+## ▍Philosophy
 
-- Minimal
-- Fast
-- Clean
-- Easy to read
-- Easy to customize
-- No unnecessary complexity
+`minimal` · `fast` · `clean` · `readable` · `easy to customize`
+
+<div align="center"><sub>More configs get added as the setup grows.</sub></div>
