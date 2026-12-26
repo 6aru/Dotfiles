@@ -4,7 +4,7 @@
 
 **Gray on black. Keyboard first. Nothing extra.**
 
-![Debian_13](https://img.shields.io/badge/Debian_13-A81D33?style=flat-square&logo=debian) ![Kitty](https://img.shields.io/badge/Kitty-181818?style=flat-square) ![Yazi](https://img.shields.io/badge/Yazi-181818?style=flat-square) ![MPD](https://img.shields.io/badge/MPD-181818?style=flat-square) ![rmpc](https://img.shields.io/badge/rmpc-181818?style=flat-square) ![Fastfetch](https://img.shields.io/badge/Fastfetch-181818?style=flat-square) ![Xfce](https://img.shields.io/badge/Xfce-181818?style=flat-square)
+![Debian_13](https://img.shields.io/badge/Debian_13-A81D33?style=flat-square&logo=debian) ![Kitty](https://img.shields.io/badge/Kitty-000000?style=flat-square) ![Yazi](https://img.shields.io/badge/Yazi-000000?style=flat-square) ![MPD](https://img.shields.io/badge/MPD-000000?style=flat-square) ![rmpc](https://img.shields.io/badge/rmpc-000000?style=flat-square) ![Fastfetch](https://img.shields.io/badge/Fastfetch-000000?style=flat-square) ![Xfce](https://img.shields.io/badge/Xfce-000000?style=flat-square)
 
 </div>
 
