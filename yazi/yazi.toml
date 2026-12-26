@@ -1,0 +1,24 @@
+[mgr]
+ratio          = [ 1, 4, 3 ]
+sort_by        = "natural"
+sort_dir_first = true
+linemode       = "size_mtime"
+show_hidden    = false
+show_symlink   = true
+scrolloff      = 5
+
+[preview]
+wrap       = "no"
+tab_size   = 2
+max_width  = 1000
+max_height = 1000
+
+[[plugin.prepend_fetchers]]
+url   = "*"
+run   = "git"
+group = "git"
+
+[[plugin.prepend_fetchers]]
+url   = "*/"
+run   = "git"
+group = "git"

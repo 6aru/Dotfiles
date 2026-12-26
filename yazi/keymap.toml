@@ -1,0 +1,7 @@
+[mgr]
+prepend_keymap = [
+  { on = "<Enter>", run = "plugin smart-enter",             desc = "Open file or enter folder" },
+  { on = "l",       run = "plugin smart-enter",             desc = "Open file or enter folder" },
+  { on = "p",       run = "plugin smart-paste",             desc = "Paste into hovered folder" },
+  { on = "T",       run = "plugin toggle-pane min-preview", desc = "Show or hide preview" },
+]

@@ -1,0 +1,59 @@
+[mgr]
+cwd          = { fg = "#ffffff", bold = true }
+border_style = { fg = "#4a4a50" }
+
+[indicator]
+parent  = { fg = "#111113", bg = "#85858c" }
+current = { fg = "#111113", bg = "#d4d4d8" }
+preview = { underline = true }
+
+[tabs]
+active   = { fg = "#ffffff", bg = "#2e2e33", bold = true }
+inactive = { fg = "#85858c", bg = "reset" }
+
+[mode]
+normal_main = { fg = "#111113", bg = "#d4d4d8", bold = true }
+normal_alt  = { fg = "#d4d4d8", bg = "#2e2e33" }
+select_main = { fg = "#111113", bg = "#ffffff", bold = true }
+select_alt  = { fg = "#ffffff", bg = "#2e2e33" }
+unset_main  = { fg = "#111113", bg = "#85858c", bold = true }
+unset_alt   = { fg = "#c9c9cc", bg = "#2e2e33" }
+
+[status]
+perm_sep   = { fg = "#4a4a50" }
+perm_type  = { fg = "#85858c" }
+perm_read  = { fg = "#c9c9cc" }
+perm_write = { fg = "#c9c9cc" }
+perm_exec  = { fg = "#ffffff" }
+
+[filetype]
+rules = [
+  { url = "*", is = "orphan", fg = "#e08080" },
+  { url = "*", is = "exec",   fg = "#ffffff" },
+  { url = "*/", fg = "#ffffff", bold = true },
+  { url = "*",  fg = "#c9c9cc" },
+]
+
+[icon]
+globs = []
+dirs  = []
+files = []
+exts  = []
+conds = [
+  { if = "dir",  text = "\uf07b", fg = "#a1a1a8" },
+  { if = "!dir", text = "\uf15b", fg = "#85858c" },
+]
+
+[git]
+untracked_sign = "?"
+unstaged_sign  = "M"
+staged_sign    = "S"
+added_sign     = "A"
+deleted_sign   = "D"
+updated_sign   = "U"
+ignored_sign   = "·"
+untracked = { fg = "#a1a1a8" }
+unstaged  = { fg = "#ffffff" }
+staged    = { fg = "#c9c9cc" }
+added     = { fg = "#c9c9cc" }
+deleted   = { fg = "#e08080" }
